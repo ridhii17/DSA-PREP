@@ -458,25 +458,3 @@ MAX = A > B ? A : B
 **Sum of first N natural numbers:**
 
 SUM = N × (N + 1) / 2
-
-### Important Concepts to Remember
-
-- Algorithm = Step-by-step solution.
-- Flowchart = Graphical representation.
-- Pseudocode = Textual representation.
-- Rectangle = Process.
-- Parallelogram = Input/Output.
-- Diamond = Decision.
-- Oval = Start/Exit.
-
----
-
-# 11. Chapter Completion Checklist
-
-- [ ] Understand flowcharts.
-- [ ] Learn all five flowchart components.
-- [ ] Understand pseudocode.
-- [ ] Understand algorithms.
-- [ ] Practice all five examples.
-- [ ] Revise interview questions.
-- [ ] Write all C++ programs independently.

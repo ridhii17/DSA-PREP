@@ -1,11 +1,5 @@
 # Chapter 3 – Operators
 
-**Course:** Apna College Sigma 8.0 – DSA with C++  
-**Language:** C++  
-**Chapter:** 03
-
----
-
 # 1. Introduction to Operators
 
 Operators are symbols that tell the compiler to perform a particular operation on one or more operands.
@@ -1016,42 +1010,3 @@ NOT:            !A
 ```
 
 ---
-
-# 14. Chapter Completion Checklist
-
-## Course Concepts
-
-- [ ] Constants
-- [ ] Implicit Typecasting
-- [ ] Explicit Typecasting
-- [ ] Practice Questions
-- [ ] Arithmetic Operators
-- [ ] Unary Arithmetic Operators
-- [ ] Assignment Operators
-- [ ] Relational Operators
-- [ ] Logical Operators
-- [ ] Bitwise Operators
-- [ ] Operator Precedence
-
-## Programming
-
-- [ ] Constants program
-- [ ] Implicit typecasting program
-- [ ] Explicit typecasting program
-- [ ] Arithmetic operators program
-- [ ] Unary operators program
-- [ ] Assignment operators program
-- [ ] Relational operators program
-- [ ] Logical operators program
-
-## Interview Preparation
-
-- [ ] Understand operator categories.
-- [ ] Explain implicit vs explicit conversion.
-- [ ] Explain prefix vs postfix.
-- [ ] Understand integer vs floating-point division.
-- [ ] Understand relational and logical operators.
-- [ ] Understand operator precedence.
-- [ ] Solve practice questions independently.
-
-**Chapter 3 Status:** Notes and concepts prepared. Programming practice and course assignment verification remain to be completed.

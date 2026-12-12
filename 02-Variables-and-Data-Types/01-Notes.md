@@ -671,71 +671,9 @@ const int n = 25;
 
 const float PI = 3.14f;
 ```
-
-### Important Rules
-
-1. Constants are declared using the `const` keyword.
-2. A const variable must be initialized when declared.
-3. Its value cannot be modified afterward.
-
-### Example: Invalid Modification
-
-```cpp
-const int n = 25;
-
-n = 30; // Compilation error
-```
-
-### Difference Between Variable and Constant
-
-| Variable | Constant |
-|---|---|
-| Value can change | Value cannot be changed through the const object |
-| Declared normally | Declared using const |
-| Example: int age = 20 | Example: const int age = 20 |
-
-### Important Interview Question
-
-**Q. What is the difference between const and #define?**
-
-- `const` declares a typed constant object.
-- `#define` creates a preprocessor macro.
-- `const` participates in C++ type checking.
-- `#define` performs textual macro substitution.
-
 ---
 
-# 13. Important Interview Questions
-
-1. What is boilerplate code?
-2. What is the role of the main() function?
-3. What is a compiler?
-4. How does a C++ program execute?
-5. What are preprocessor directives?
-6. What is the purpose of #include?
-7. What is the purpose of #define?
-8. What is a namespace?
-9. What is the std namespace?
-10. What is a variable?
-11. What is a literal?
-12. What is the difference between declaration and initialization?
-13. What are comments?
-14. What is the difference between cin and cout?
-15. What is a data type?
-16. What is the difference between int and float?
-17. What is the difference between float and double?
-18. What is the size of char?
-19. What is the sizeof operator?
-20. What are naming conventions?
-21. What is a constant?
-22. What is the difference between const and #define?
-23. Is C++ case-sensitive?
-24. What are primitive data types?
-25. What is the difference between a variable and a constant?
-
----
-
-# 14. Quick Revision Sheet
+# 13. Quick Revision Sheet
 
 | Concept | Important Point |
 |---|---|
@@ -759,22 +697,3 @@ n = 30; // Compilation error
 | const | Declares a constant |
 
 ---
-
-# 15. Chapter Completion Checklist
-
-- [ ] Boilerplate Code
-- [ ] How Code Runs
-- [ ] Preprocessor Directive
-- [ ] Main Function
-- [ ] Namespace
-- [ ] Variables in C++
-- [ ] Comments
-- [ ] Input in C++
-- [ ] Naming Conventions
-- [ ] Data Types
-- [ ] Memory
-- [ ] Constants
-- [ ] Practice all programs
-- [ ] Revise interview questions
-
-**Chapter 2: Variables & Data Types**
